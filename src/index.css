@@ -1,0 +1,474 @@
+:root {
+  --bg-color: #fafafa;
+  --border-color: #dbdbdb;
+  --insta-blue: #0095f6;
+  --text-dark: #262626;
+  --text-muted: #8e8e8e;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+}
+
+/* Main Layout: Sidebar on left, Content on right */
+.main-layout {
+  display: flex;
+}
+
+.content-area {
+  margin-left: 250px; /* Width of sidebar */
+  flex-grow: 1;
+  min-height: 100vh;
+}
+
+.sidebar-container {
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background-color: white;
+  border-right: 1px solid var(--border-color);
+  padding: 20px 12px;
+  z-index: 100;
+}
+
+.logo-text {
+  width: 103px;
+  margin-bottom: 30px;
+  margin-left: 10px;
+}
+
+.side-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-dark);
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.side-link:hover {
+  background-color: gray;
+  cursor: pointer;
+}
+
+.side-link i {
+  font-size: 24px;
+}
+
+.side-link.active {
+  font-weight: bold;
+}
+
+/* Stories */
+.stories-container {
+  display: flex;
+  gap: 15px;
+  padding: 16px;
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.gradient-border-wrap {
+  width: 66px;
+  height: 66px;
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  border-radius: 50%;
+  padding: 2px;
+  display: flex;
+}
+
+.white-inner-border {
+  background: white;
+  border-radius: 50%;
+  padding: 2px;
+  width: 100%;
+  height: 100%;
+}
+
+.story-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Posts */
+.post-card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  margin-bottom: 12px;
+  max-width: 470px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.post-image-container img {
+  width: 100%;
+  max-height: 585px;
+  object-fit: cover;
+}
+
+.profile-header {
+  margin-bottom: 44px;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-tabs {
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.tab-item {
+  padding: 15px 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.post-square {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+}
+
+.post-square img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s;
+}
+
+.post-square:hover img {
+  opacity: 0.8;
+}
+
+.story-viewer-bg {
+  background-color: #1a1a1a;
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  z-index: 2000;
+  top: 0;
+  left: 0;
+}
+
+.story-progress-container {
+  display: flex;
+  gap: 4px;
+  padding: 10px;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.progress-track {
+  height: 2px;
+  background: rgba(255, 255, 255, 0.3);
+  flex: 1;
+}
+
+.progress-fill {
+  background: white;
+  height: 100%;
+}
+
+.profile-container {
+    max-width: 935px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.profile-pic-wrapper {
+    width: 150px;
+    height: 150px;
+}
+
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover; /* This stops the image from stretching */
+    border: 1px solid #dbdbdb;
+}
+
+/* Tab Styling */
+.profile-tabs {
+    border-top: 1px solid #dbdbdb;
+    gap: 60px;
+    margin-top: 50px;
+}
+
+.tab-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 15px 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #8e8e8e;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.tab-item.active {
+    color: #262626;
+    border-top: 1px solid #262626;
+    margin-top: -1px;
+}
+
+/* Post Grid Fixing the "Big Image" problem */
+.post-square {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Forces a perfect square */
+    overflow: hidden;
+    background-color: #efefef;
+    cursor: pointer;
+}
+
+.post-square img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Crops the image to fill the square box */
+    display: block;
+}
+
+.post-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    font-weight: bold;
+}
+
+.post-square:hover .post-overlay {
+    opacity: 1;
+}
+
+.edit-btn {
+    background-color: #efefef;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #262626;
+}
+
+/* The square box */
+.post-square {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Forces it to be a perfect square */
+  overflow: hidden;
+  background-color: #efefef;
+}
+
+/* The actual image inside the square */
+.post-square img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Crops the image to fit the square */
+  display: block;
+}
+
+.story-viewer-bg {
+  position: fixed;
+  inset: 0;
+  background-color: #1a1a1a;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* The blurry background effect */
+.story-blur-bg {
+  position: absolute;
+  inset: -20px;
+  background-size: cover;
+  background-position: center;
+  filter: blur(40px) brightness(0.5);
+  z-index: -1;
+}
+
+.story-content-container {
+  position: relative;
+  width: 100%;
+  max-width: 420px; /* Forces phone-width on desktop */
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-media-wrapper {
+  flex: 1;
+  background-color: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.story-full-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Keeps original ratio within the phone frame */
+}
+
+/* Header & Progress Positioning */
+.story-header {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  padding: 0 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.story-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Add this to your index.css */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.story-progress-container {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  gap: 4px;
+  z-index: 10;
+}
+
+/* Navigation Buttons (Desktop) */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-btn:hover { background: rgba(255, 255, 255, 0.4); }
+.nav-btn.prev { left: -80px; }
+.nav-btn.next { right: -80px; }
+
+@media (max-width: 600px) {
+  .nav-btn { display: none; } /* Hide buttons on mobile touch */
+}
+
+.edit-profile-container {
+  z-index: 1100;
+  position: relative;
+}
+
+.custom-input-group label {
+  display: block;
+  margin-bottom: -2px;
+}
+
+.custom-input-group input, 
+.custom-input-group textarea {
+  outline: none;
+  font-size: 16px;
+  background: transparent;
+  transition: border-color 0.2s;
+}
+
+.custom-input-group input:focus, 
+.custom-input-group textarea:focus {
+  border-bottom: 1px solid #000 !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Header styling */
+.edit-header h6 {
+  font-size: 16px;
+}
+
+.followers-page {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.extra-small {
+  font-size: 12px;
+}
+
+.remove-btn-gray {
+  background-color: #efefef;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 15px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+  transition: background 0.2s;
+}
+
+.remove-btn-gray:hover {
+  background-color: #dbdbdb;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Hide scrollbar for the page but allow scrolling */
+.followers-page::-webkit-scrollbar {
+  display: none;
+}
