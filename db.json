@@ -1,0 +1,165 @@
+{
+  "posts": [
+    {
+      "id": "post_101",
+      "user": {
+        "username": "pixel_journey",
+        "full_name": "Alex River",
+        "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex"
+      },
+      "media": {
+        "type": "image",
+        "url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+        "aspect_ratio": "1:1"
+      },
+      "caption": "Woke up in paradise today. Nature never ceases to amaze me! 🏔️✨ #adventure #travelgram",
+      "location": "Banff National Park, Canada",
+      "stats": {
+        "likes": 1240,
+        "comments_count": 42,
+        "shares": 15
+      },
+      "top_comments": [
+        {
+          "username": "traveler_bee",
+          "text": "This view is insane!"
+        },
+        {
+          "username": "nature_lover",
+          "text": "Adding this to my bucket list 📍"
+        }
+      ],
+      "created_at": "2023-10-25T14:30:00Z",
+      "is_liked": false,
+      "is_saved": true
+    },
+    {
+      "id": "post_102",
+      "user": {
+        "username": "tech_guru",
+        "full_name": "Sarah Chen",
+        "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
+      },
+      "media": {
+        "type": "image",
+        "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+        "aspect_ratio": "4:5"
+      },
+      "caption": "My desk setup for the weekend. Deep work mode engaged. 💻☕ #coding #setup #mernstack",
+      "location": "San Francisco, CA",
+      "stats": {
+        "likes": 856,
+        "comments_count": 18,
+        "shares": 5
+      },
+      "top_comments": [
+        {
+          "username": "dev_mike",
+          "text": "What monitor are you using?"
+        }
+      ],
+      "created_at": "2023-10-26T09:15:00Z",
+      "is_liked": true,
+      "is_saved": false
+    },
+    {
+      "id": "post_103",
+      "user": {
+        "username": "foodie_vibes",
+        "full_name": "Marco Rossi",
+        "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=Marco"
+      },
+      "media": {
+        "type": "image",
+        "url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38",
+        "aspect_ratio": "1:1"
+      },
+      "caption": "Authentic Neapolitan pizza is a love language. 🍕❤️ #foodporn #italy",
+      "location": "Naples, Italy",
+      "stats": {
+        "likes": 3420,
+        "comments_count": 120,
+        "shares": 89
+      },
+      "top_comments": [],
+      "created_at": "2023-10-26T18:45:00Z",
+      "is_liked": false,
+      "is_saved": false
+    }
+  ],
+  "profile": {
+    "username": "pixel_journey_life",
+    "full_name": "Alex Rosie ",
+    "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
+    "bio": "The world traveler see arround the  world beautiful natures its my hooby and i follow it daily"
+  },
+  "suggestions": [
+    {
+      "id": "user_002",
+      "username": "nature_snapper",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=NatureSnapper"
+    },
+    {
+      "id": "user_003",
+      "username": "urban_explorer",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=UrbanExplorer"
+    },
+    {
+      "id": "user_004",
+      "username": "foodie_delight",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=FoodieDelight"
+    },
+    {
+      "id": "user_005",
+      "username": "tech_trends",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=TechTrends"
+    },
+    {
+      "id": "user_006",
+      "username": "travel_diaries",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=TravelDiaries"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "username": "pixel_journey",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
+      "media_url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+      "is_viewed": false
+    },
+    {
+      "id": "2",
+      "username": "tech_guru",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
+      "media_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+      "is_viewed": true
+    },
+    {
+      "id": "3",
+      "username": "foodie_vibes",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=Marco",
+      "media_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38",
+      "is_viewed": false
+    }
+  ],
+  "followers": [
+    {
+      "id": "user_009",
+      "username": "gourmet_gal",
+      "profile_picture": "https://api.dicebear.com/7.x/avataaars/svg?seed=GourmetGal"
+    },
+    {
+      "id": "user_006",
+      "username": "travel_diaries"
+    },
+    {
+      "id": "user_004",
+      "username": "foodie_delight"
+    },
+    {
+      "id": "user_002",
+      "username": "nature_snapper"
+    }
+  ]
+}
